@@ -3,7 +3,7 @@
 ## CNN-Based Classification System using CIFAKE Dataset
 
 **Author:** Dara NEB  
-**Date Generated:** April 19, 2026  
+**Date Created:** April 19, 2026  
 **Notebook:** `CIFAKE_Real_and_AI_Generated_Synthetic_Images_Classifier_Dara_NEB.ipynb`
 
 ---
